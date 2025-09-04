@@ -1,0 +1,5 @@
+{
+  "name": "AnimeHub",
+  "description": "A modern, fast, and feature-rich anime streaming application built with React and Tailwind CSS, providing a seamless viewing experience inspired by leading anime platforms.",
+  "requestFramePermissions": []
+}
